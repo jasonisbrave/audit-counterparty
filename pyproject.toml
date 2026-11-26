@@ -1,0 +1,10 @@
+[project]
+name = "audit-counterparty"
+version = "0.1.0"
+description = "外部单位存续查询（人工）：读取发函清单，生成查询清单，合并人工查询状态与证据。"
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.0", "openpyxl>=3.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-q"

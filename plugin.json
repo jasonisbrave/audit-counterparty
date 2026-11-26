@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "counterparty-existence",
+  "name": "外部单位存续查询（人工）",
+  "version": "0.1.0",
+  "kind": "tool",
+  "api_version": "1",
+  "protocol": "jsonrpc-stdio",
+  "entry": "python -m counterparty_plugin",
+  "tools": [
+    "counterparty-existence"
+  ],
+  "skills": [
+    "counterparty-existence"
+  ],
+  "description": "发函清单生成查询清单；人工填写存续状态/证据后合并分类。首版不自动抓取。",
+  "compatibility": {
+    "shell": ">=0.1.0",
+    "engine": ">=0.1.0",
+    "sdk": ">=1.0.0"
+  },
+  "permissions": {
+    "filesystem": {
+      "read": [
+        "project:input",
+        "project:workpapers"
+      ],
+      "write": [
+        "project:output",
+        "project:evidence"
+      ]
+    },
+    "network": {
+      "domains": []
+    },
+    "external_apps": [],
+    "shell": false
+  },
+  "resources": {
+    "timeout_sec": 120,
+    "memory_mb": 2048,
+    "concurrency": 1
+  }
+}
