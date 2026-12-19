@@ -6,7 +6,7 @@
   "kind": "tool",
   "api_version": "1",
   "protocol": "jsonrpc-stdio",
-  "entry": "python -m counterparty_plugin",
+  "entry": "rust\\target\\release\\counterparty-existence.exe",
   "tools": [
     "counterparty-existence"
   ],

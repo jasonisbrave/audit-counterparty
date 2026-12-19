@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":2,"method":"run","params":{"job":{"job_id":"sample-prepare","inputs":[{"kind":"confirmation_list","path":"samples/project/input/发函清单.csv"}],"project":{"root":"samples/project"},"out_dir":"samples/out/prepare","params":{}}}}

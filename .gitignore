@@ -1,6 +1,10 @@
-__pycache__/
-*.py[cod]
-.pytest_cache/
+# Rust 构建产物
+rust/target/
+
+# 示例运行输出
+samples/out/
+
+# 本地临时目录
 .venv/
 dist/
 build/
